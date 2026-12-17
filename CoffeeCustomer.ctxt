@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=CoffeeCustomer
+comment0.text=\r\n\ CoffeeCustomer\ \u2014\ \u043A\u043E\u0444\u0435\ \u0430\u0432\u0430\u0445\ \u04AF\u0439\u043B\u0447\u043B\u04AF\u04AF\u043B\u044D\u0433\u0447\:\ 3\ \u043C\u0438\u043D\u0443\u0442.\r\n
+comment1.params=customerName
+comment1.target=CoffeeCustomer(java.lang.String)
+comment1.text=customerName\ \u043D\u044D\u0440\u0442\u044D\u0439,\ \u043A\u043E\u0444\u0435\ \u0430\u0432\u0430\u0445\ \u04AF\u0439\u043B\u0447\u043B\u04AF\u04AF\u043B\u044D\u0433\u0447.
+comment2.params=
+comment2.target=int\ getServiceMinutes()
+comment2.text=\u041A\u043E\u0444\u0435\:\ 3\ \u043C\u0438\u043D\u0443\u0442.
+numComments=3

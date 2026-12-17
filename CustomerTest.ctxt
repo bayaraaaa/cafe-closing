@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=CustomerTest
+comment0.text=\r\n\ \u04AE\u0439\u043B\u0447\u043B\u04AF\u04AF\u043B\u044D\u0433\u0447\u0434\u0438\u0439\u043D\ \u0442\u0435\u0441\u0442\:\ \u0442\u04E9\u0440\u04E9\u043B\ \u0431\u04AF\u0440\ \u04E9\u04E9\u0440\u0438\u0439\u043D\ \u0445\u0443\u0433\u0430\u0446\u0430\u0430\u0442\u0430\u0439.\r\n
+comment1.params=
+comment1.target=void\ plainCustomerTakesTwo()
+comment2.params=
+comment2.target=void\ teaTakesOne()
+comment3.params=
+comment3.target=void\ coffeeTakesThree()
+comment4.params=
+comment4.target=void\ lunchTakesFive()
+comment5.params=
+comment5.target=void\ describeUsesTheOverride()
+comment6.params=
+comment6.target=void\ teaDescribe()
+numComments=7
