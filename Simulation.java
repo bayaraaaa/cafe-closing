@@ -86,7 +86,7 @@ public class Simulation {
      * TODO: хаалттай үед хүн ирүүлэхгүй (эс бөгөөс join шиднэ).
      */
     public void step() {
-        if (random.nextInt(100) < arrivalChance) {
+        if (!cafe.isClosed() && random.nextInt(100) < arrivalChance) {
             arrived = arrived + 1;
             cafe.join(randomCustomer("Үйлчлүүлэгч " + arrived));
         }
