@@ -49,7 +49,7 @@ public class Cafe {
      * TODO: шинэ ArrayList-д line-ийг хуулж буцаа (line-ийг өөрөө биш).
      */
     public ArrayList<Customer> getLine() {
-        return null; // TODO
+        return new ArrayList<>(line);
     }
 
     /** Дараалал дахь бүх хүнд үйлчлэх нийт минут. */
