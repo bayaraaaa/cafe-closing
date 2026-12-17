@@ -30,6 +30,7 @@ public class Cafe {
         closed = true;
     }
 
+
     /** Хаалттай бол true. */
     public boolean isClosed() {
         return closed;
