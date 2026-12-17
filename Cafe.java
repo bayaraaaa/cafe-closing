@@ -19,6 +19,9 @@ public class Cafe {
      * TODO: closed бол throw new IllegalStateException("Цайны газар хаалттай").
      */
     public void join(Customer customer) {
+        if (closed) {
+            throw new IllegalStateException("Цайны газар хаалттай");
+        }
         line.add(customer);
     }
 
