@@ -112,7 +112,13 @@ public class Simulation {
      * TODO: cafe.close(); дараалал ба лангуу хоосортол step хийж минутаа тоол.
      */
     public int closeAndFinish() {
-        return 0;
+        cafe.close();
+        int minutes = 0;
+        while (cafe.getLineLength() > 0 || current != null) {
+            step();
+            minutes++;
+        }
+        return minutes;
     }
 
     /** chance-тай симуляц үүсгэж чадвал "OK", үгүй бол "Алдаа: " ба exception-ий мессеж. */
