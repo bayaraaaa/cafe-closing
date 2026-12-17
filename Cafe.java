@@ -27,7 +27,9 @@ public class Cafe {
      * TODO: closed-ийг true болго.
      */
     public void close() {
+        closed = true;
     }
+
 
     /** Хаалттай бол true. */
     public boolean isClosed() {
